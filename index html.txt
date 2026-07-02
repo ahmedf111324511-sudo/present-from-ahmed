@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>هدية خاصة</title>
+    <style>
+        body { text-align: center; font-family: sans-serif; background-color: #fce4ec; padding-top: 100px; }
+        #gift-content { display: none; }
+        input { padding: 10px; border-radius: 5px; border: 1px solid #ccc; }
+        button { padding: 10px 20px; cursor: pointer; background: #e91e63; color: white; border: none; border-radius: 5px; }
+    </style>
+</head>
+<body>
+
+    <div id="login-screen">
+        <h2>أدخل كلمة السر</h2>
+        <input type="password" id="password" placeholder="كلمة السر">
+        <button onclick="checkPassword()">فتح الهدية</button>
+    </div>
+
+    <div id="gift-content">
+        <h1>أحبك كثيراً ❤️</h1>
+        <p>هذه الهدية صُنعت خصيصاً لكِ</p>
+    </div>
+
+    <script>
+        function checkPassword() {
+            let pass = document.getElementById('password').value;
+            if (pass === "love") { // يمكنك تغيير كلمة السر من هنا
+                document.getElementById('login-screen').style.display = 'none';
+                document.getElementById('gift-content').style.display = 'block';
+            } else {
+                alert("كلمة سر خاطئة!");
+            }
+        }
+    </script>
+</body>
+</html>
